@@ -1,0 +1,10 @@
+body {
+  background-color: black;
+  color: whitesmoke;
+  font-family: Muli, sans-serif;
+  color:#EEEEEE;
+  font-size: 20px;
+  display: flex;
+  justify-content: center;
+  margin-top: 10%;
+}

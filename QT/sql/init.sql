@@ -1,0 +1,1 @@
+CREATE TABLE IF NOT EXISTS Accounts (username VARCHAR(10) UNIQUE PRIMARY KEY, password VARCHAR(10), balance FLOAT(30))
